@@ -1,0 +1,8 @@
+{
+  "name": "Casino Bingo Game",
+  "description": "A real-time multiplayer casino-themed bingo game with synchronized server-controlled timers, draw cycles, auto-marking, and validation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

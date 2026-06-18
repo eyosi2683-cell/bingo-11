@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Space Grotesk', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  /* Custom casino theme colors */
+  --color-gold-50: #fefcf0;
+  --color-gold-100: #fef8d4;
+  --color-gold-200: #fdf0a1;
+  --color-gold-300: #fce263;
+  --color-gold-400: #facf31;
+  --color-gold-500: #ecbb11;
+  --color-gold-600: #cc9707;
+  --color-gold-700: #a37007;
+  --color-gold-800: #85580a;
+  --color-gold-900: #714a0f;
+  --color-gold-950: #422703;
+
+  --color-navy-50: #f0f3fa;
+  --color-navy-100: #dee6f3;
+  --color-navy-200: #c2d2ea;
+  --color-navy-300: #98b4db;
+  --color-navy-400: #698ec8;
+  --color-navy-500: #496eb6;
+  --color-navy-600: #37549c;
+  --color-navy-700: #2d447e;
+  --color-navy-800: #21325c;
+  --color-navy-900: #1b264b;
+  --color-navy-950: #0a0d1e;
+}
+
+@keyframes pulse-gold {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(236, 187, 17, 0.7);
+  }
+  50% {
+    transform: scale(1.05);
+    box-shadow: 0 0 12px 4px rgba(236, 187, 17, 0.4);
+  }
+}
+
+.pulse-gold {
+  animation: pulse-gold 2s infinite ease-in-out;
+}
+
+/* Custom subtle canvas glowing effect */
+.casino-card-glow {
+  box-shadow: 0 0 20px rgba(236, 187, 17, 0.08);
+}
+.casino-card-glow-active {
+  box-shadow: 0 0 25px rgba(236, 187, 17, 0.25);
+}
